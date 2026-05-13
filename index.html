@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ATM Banking Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🏧 ATM Banking Simulator</h1>
+
+    <div class="balance-box">
+      <h2>Current Balance</h2>
+      <span id="balance">₹0</span>
+    </div>
+
+    <div class="input-box">
+      <input type="number" id="amount" placeholder="Enter Amount">
+    </div>
+
+    <div class="btn-box">
+      <button id="depositBtn">Deposit</button>
+      <button id="withdrawBtn">Withdraw</button>
+      <button id="checkBtn">Check Balance</button>
+    </div>
+
+    <div class="history-box">
+      <h2>Transaction History</h2>
+      <ul id="history"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
